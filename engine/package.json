@@ -1,0 +1,1 @@
+{"dependencies":{"playwright":"^1.66.0"},"name":"website-audit-pro-engine","private":true,"scripts":{"audit":"node audit.mjs"},"type":"module","version":"1.0.0"}

@@ -1,0 +1,307 @@
+{
+  "job_id": "job-7g43Z9qDm8Bv",
+  "url": "https://www.vocalingo.app/",
+  "final_url": "https://www.vocalingo.app/en",
+  "audited_at": "2026-12-27T15:15:07.321Z",
+  "error": null,
+  "scores": {
+    "performance": 78,
+    "seo": 84,
+    "security": 54,
+    "best_practices": 100,
+    "overall": 78,
+    "grade": "B"
+  },
+  "metrics": {
+    "status_code": 200,
+    "response_ms": 279,
+    "redirects": [
+      {
+        "from": "https://www.vocalingo.app/",
+        "to": "https://www.vocalingo.app/en",
+        "status": 307
+      }
+    ],
+    "load_ms": 1566,
+    "mobile_load_ms": 573,
+    "dom_content_loaded_ms": 216,
+    "ttfb_ms": 103,
+    "lcp_ms": 520,
+    "cls": 0.1407,
+    "requests": 53,
+    "failed_requests": 0,
+    "console_errors": 0,
+    "total_bytes": 2853906,
+    "broken_links": {
+      "checked": 15,
+      "broken": []
+    },
+    "browser_error": null
+  },
+  "security_headers": {
+    "https": true,
+    "hsts": true,
+    "csp": false,
+    "x_content_type_options": false,
+    "frame_protection": false,
+    "referrer_policy": false,
+    "permissions_policy": false,
+    "server": "Vercel"
+  },
+  "seo": {
+    "title": "VocaLingo: AI Voice Translator, Video Dubbing & Captions",
+    "title_length": 56,
+    "description": "Translate voice messages in the speaker&#x27;s own voice, dub videos with lip-sync, add animated captions to videos, make AI calls, and chat with top AI models in one app.",
+    "description_length": 171,
+    "canonical": "https://www.vocalingo.app/en",
+    "viewport": true,
+    "lang": "en",
+    "charset": "utf-8",
+    "h1_count": 1,
+    "images": 81,
+    "images_without_alt": 74,
+    "robots_txt": true,
+    "sitemap_xml": true,
+    "favicon": "/favicon.ico?favicon.dd1a9baa.ico"
+  },
+  "og": {
+    "title": "VocaLingo: AI Voice Translator, Video Dubbing & Captions",
+    "description": "Translate voice messages in the speaker&#x27;s own voice, dub videos with lip-sync, add animated captions to videos, make AI calls, and chat with top AI models in one app.",
+    "image": "https://www.vocalingo.app/og.png",
+    "url": "https://www.vocalingo.app/en",
+    "type": "website"
+  },
+  "screenshots": {
+    "desktop": "desktop.png",
+    "mobile": "mobile.png"
+  },
+  "findings": [
+    {
+      "category": "security",
+      "status": "pass",
+      "title": "HTTPS",
+      "detail": "Situs dilayani lewat HTTPS terenkripsi."
+    },
+    {
+      "category": "security",
+      "status": "pass",
+      "title": "HSTS (Strict-Transport-Security)",
+      "detail": "Header HSTS aktif, browser dipaksa selalu HTTPS."
+    },
+    {
+      "category": "security",
+      "status": "warn",
+      "title": "Content-Security-Policy",
+      "detail": "Header CSP belum ada, risiko XSS lebih besar."
+    },
+    {
+      "category": "security",
+      "status": "warn",
+      "title": "X-Content-Type-Options",
+      "detail": "Header nosniff belum ada."
+    },
+    {
+      "category": "security",
+      "status": "warn",
+      "title": "Proteksi clickjacking",
+      "detail": "Tidak ada X-Frame-Options / frame-ancestors."
+    },
+    {
+      "category": "security",
+      "status": "warn",
+      "title": "Referrer-Policy",
+      "detail": "Header Referrer-Policy belum ada."
+    },
+    {
+      "category": "security",
+      "status": "warn",
+      "title": "Permissions-Policy",
+      "detail": "Header Permissions-Policy belum ada."
+    },
+    {
+      "category": "security",
+      "status": "pass",
+      "title": "Header Server",
+      "detail": "Server mengumumkan: Vercel"
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "Status HTTP halaman utama",
+      "detail": "Halaman utama membalas 200 OK."
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "Judul halaman (title)",
+      "detail": "“VocaLingo: AI Voice Translator, Video Dubbing & Captions” (56 karakter)."
+    },
+    {
+      "category": "seo",
+      "status": "warn",
+      "title": "Meta description",
+      "detail": "171 karakter."
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "Canonical URL",
+      "detail": "Canonical: https://www.vocalingo.app/en"
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "Viewport mobile",
+      "detail": "Meta viewport ada, tampilan HP menyesuaikan."
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "Bahasa halaman (lang)",
+      "detail": "lang=\"en\"."
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "Charset",
+      "detail": "Charset utf-8."
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "Open Graph (preview sosmed)",
+      "detail": "og:title, og:description, dan og:image lengkap."
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "Twitter Card",
+      "detail": "twitter:card = summary_large_image."
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "Favicon",
+      "detail": "Favicon terpasang."
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "Heading H1",
+      "detail": "Tepat satu H1."
+    },
+    {
+      "category": "seo",
+      "status": "warn",
+      "title": "Alt text gambar",
+      "detail": "74 dari 81 gambar tanpa alt text."
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "robots.txt",
+      "detail": "robots.txt ditemukan."
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "sitemap.xml",
+      "detail": "sitemap.xml ditemukan."
+    },
+    {
+      "category": "performance",
+      "status": "pass",
+      "title": "Waktu muat halaman",
+      "detail": "Halaman selesai dimuat dalam 1.57 detik (desktop)."
+    },
+    {
+      "category": "performance",
+      "status": "pass",
+      "title": "Waktu respons server (TTFB)",
+      "detail": "Byte pertama diterima dalam 103 ms."
+    },
+    {
+      "category": "performance",
+      "status": "fail",
+      "title": "Ukuran total halaman",
+      "detail": "Total unduhan halaman sekitar 2.72 MB dari 53 request."
+    },
+    {
+      "category": "performance",
+      "status": "pass",
+      "title": "Jumlah request",
+      "detail": "53 request untuk memuat halaman."
+    },
+    {
+      "category": "performance",
+      "status": "pass",
+      "title": "Largest Contentful Paint (LCP)",
+      "detail": "Konten terbesar tampil dalam 520 ms."
+    },
+    {
+      "category": "performance",
+      "status": "warn",
+      "title": "Cumulative Layout Shift (CLS)",
+      "detail": "Skor pergeseran layout 0.141."
+    },
+    {
+      "category": "performance",
+      "status": "pass",
+      "title": "Kompresi teks (gzip/brotli)",
+      "detail": "Kompresi aktif: br."
+    },
+    {
+      "category": "performance",
+      "status": "pass",
+      "title": "Cache-Control",
+      "detail": "Cache-Control: public, max-age=0, must-revalidate"
+    },
+    {
+      "category": "best_practices",
+      "status": "pass",
+      "title": "Error di console browser",
+      "detail": "Tidak ada error JavaScript saat halaman dimuat."
+    },
+    {
+      "category": "best_practices",
+      "status": "pass",
+      "title": "Request gagal",
+      "detail": "Semua aset berhasil dimuat."
+    },
+    {
+      "category": "best_practices",
+      "status": "pass",
+      "title": "Link internal rusak",
+      "detail": "15 link internal dicek, semuanya hidup."
+    },
+    {
+      "category": "best_practices",
+      "status": "pass",
+      "title": "Rantai redirect",
+      "detail": "1 kali redirect sebelum sampai tujuan."
+    },
+    {
+      "category": "best_practices",
+      "status": "pass",
+      "title": "Doctype HTML5",
+      "detail": "<!doctype html> terpasang."
+    },
+    {
+      "category": "best_practices",
+      "status": "pass",
+      "title": "Koneksi aman untuk pengunjung",
+      "detail": "Pengunjung terhubung lewat koneksi terenkripsi."
+    }
+  ],
+  "recommendations": [
+    "Tambahkan Content-Security-Policy untuk membatasi sumber script dan style yang boleh dimuat.",
+    "Tambahkan header X-Content-Type-Options: nosniff.",
+    "Tambahkan X-Frame-Options atau CSP frame-ancestors untuk mencegah clickjacking.",
+    "Tambahkan Referrer-Policy (mis. strict-origin-when-cross-origin).",
+    "Tambahkan Permissions-Policy untuk membatasi akses kamera/mikrofon/lokasi.",
+    "Tulis meta description 50–160 karakter yang mengundang klik dari hasil pencarian.",
+    "Isi alt text pada semua gambar untuk aksesibilitas dan SEO gambar.",
+    "Kecilkan ukuran halaman: kompres gambar ke WebP, minify CSS/JS, hapus aset tak terpakai.",
+    "Kurangi CLS: beri ukuran pasti pada gambar/iklan agar layout tidak melompat."
+  ]
+}

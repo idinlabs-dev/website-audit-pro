@@ -1,0 +1,308 @@
+{
+  "job_id": "job-7cbO-_I1ZdQa",
+  "url": "https://example.com/",
+  "final_url": "https://example.com/",
+  "audited_at": "2026-12-27T13:28:27.445Z",
+  "error": null,
+  "scores": {
+    "performance": 95,
+    "seo": 19,
+    "security": 42,
+    "best_practices": 100,
+    "overall": 64,
+    "grade": "C"
+  },
+  "metrics": {
+    "status_code": 200,
+    "response_ms": 65,
+    "redirects": [],
+    "load_ms": 81,
+    "mobile_load_ms": 57,
+    "dom_content_loaded_ms": 77,
+    "ttfb_ms": 50,
+    "lcp_ms": 100,
+    "cls": 0,
+    "requests": 2,
+    "failed_requests": 0,
+    "console_errors": 0,
+    "total_bytes": 2540,
+    "broken_links": {
+      "checked": 0,
+      "broken": []
+    },
+    "browser_error": null
+  },
+  "security_headers": {
+    "https": true,
+    "hsts": false,
+    "csp": false,
+    "x_content_type_options": false,
+    "frame_protection": false,
+    "referrer_policy": false,
+    "permissions_policy": false,
+    "server": "cloudflare"
+  },
+  "seo": {
+    "title": "Example Domain",
+    "title_length": 14,
+    "description": null,
+    "description_length": 0,
+    "canonical": null,
+    "viewport": false,
+    "lang": null,
+    "charset": "utf-8",
+    "h1_count": 0,
+    "images": 0,
+    "images_without_alt": 0,
+    "robots_txt": false,
+    "sitemap_xml": false,
+    "favicon": "/favicon.ico"
+  },
+  "og": {
+    "title": null,
+    "description": null,
+    "image": null,
+    "url": null,
+    "type": null
+  },
+  "screenshots": {
+    "desktop": "desktop.png",
+    "mobile": "mobile.png"
+  },
+  "findings": [
+    {
+      "category": "security",
+      "status": "pass",
+      "title": "HTTPS",
+      "detail": "Situs dilayani lewat HTTPS terenkripsi."
+    },
+    {
+      "category": "security",
+      "status": "warn",
+      "title": "HSTS (Strict-Transport-Security)",
+      "detail": "Header HSTS belum ada."
+    },
+    {
+      "category": "security",
+      "status": "warn",
+      "title": "Content-Security-Policy",
+      "detail": "Header CSP belum ada, risiko XSS lebih besar."
+    },
+    {
+      "category": "security",
+      "status": "warn",
+      "title": "X-Content-Type-Options",
+      "detail": "Header nosniff belum ada."
+    },
+    {
+      "category": "security",
+      "status": "warn",
+      "title": "Proteksi clickjacking",
+      "detail": "Tidak ada X-Frame-Options / frame-ancestors."
+    },
+    {
+      "category": "security",
+      "status": "warn",
+      "title": "Referrer-Policy",
+      "detail": "Header Referrer-Policy belum ada."
+    },
+    {
+      "category": "security",
+      "status": "warn",
+      "title": "Permissions-Policy",
+      "detail": "Header Permissions-Policy belum ada."
+    },
+    {
+      "category": "security",
+      "status": "pass",
+      "title": "Header Server",
+      "detail": "Server mengumumkan: cloudflare"
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "Status HTTP halaman utama",
+      "detail": "Halaman utama membalas 200 OK."
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "Judul halaman (title)",
+      "detail": "“Example Domain” (14 karakter)."
+    },
+    {
+      "category": "seo",
+      "status": "fail",
+      "title": "Meta description",
+      "detail": "Tidak ada meta description."
+    },
+    {
+      "category": "seo",
+      "status": "warn",
+      "title": "Canonical URL",
+      "detail": "Tidak ada link canonical."
+    },
+    {
+      "category": "seo",
+      "status": "fail",
+      "title": "Viewport mobile",
+      "detail": "Tidak ada meta viewport, tampilan HP akan mengecil."
+    },
+    {
+      "category": "seo",
+      "status": "warn",
+      "title": "Bahasa halaman (lang)",
+      "detail": "Atribut lang pada <html> belum ada."
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "Charset",
+      "detail": "Charset utf-8."
+    },
+    {
+      "category": "seo",
+      "status": "fail",
+      "title": "Open Graph (preview sosmed)",
+      "detail": "Baru 0 dari 3 tag Open Graph utama yang ada."
+    },
+    {
+      "category": "seo",
+      "status": "warn",
+      "title": "Twitter Card",
+      "detail": "Tidak ada meta twitter:card."
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "Favicon",
+      "detail": "Favicon terpasang."
+    },
+    {
+      "category": "seo",
+      "status": "fail",
+      "title": "Heading H1",
+      "detail": "Tidak ada H1 di halaman."
+    },
+    {
+      "category": "seo",
+      "status": "pass",
+      "title": "Alt text gambar",
+      "detail": "Tidak ada gambar <img> di halaman."
+    },
+    {
+      "category": "seo",
+      "status": "warn",
+      "title": "robots.txt",
+      "detail": "robots.txt tidak ditemukan."
+    },
+    {
+      "category": "seo",
+      "status": "warn",
+      "title": "sitemap.xml",
+      "detail": "sitemap.xml tidak ditemukan."
+    },
+    {
+      "category": "performance",
+      "status": "pass",
+      "title": "Waktu muat halaman",
+      "detail": "Halaman selesai dimuat dalam 81 ms (desktop)."
+    },
+    {
+      "category": "performance",
+      "status": "pass",
+      "title": "Waktu respons server (TTFB)",
+      "detail": "Byte pertama diterima dalam 50 ms."
+    },
+    {
+      "category": "performance",
+      "status": "pass",
+      "title": "Ukuran total halaman",
+      "detail": "Total unduhan halaman sekitar 2 KB dari 2 request."
+    },
+    {
+      "category": "performance",
+      "status": "pass",
+      "title": "Jumlah request",
+      "detail": "2 request untuk memuat halaman."
+    },
+    {
+      "category": "performance",
+      "status": "pass",
+      "title": "Largest Contentful Paint (LCP)",
+      "detail": "Konten terbesar tampil dalam 100 ms."
+    },
+    {
+      "category": "performance",
+      "status": "pass",
+      "title": "Cumulative Layout Shift (CLS)",
+      "detail": "Skor pergeseran layout 0.000."
+    },
+    {
+      "category": "performance",
+      "status": "pass",
+      "title": "Kompresi teks (gzip/brotli)",
+      "detail": "Kompresi aktif: br."
+    },
+    {
+      "category": "performance",
+      "status": "warn",
+      "title": "Cache-Control",
+      "detail": "Tidak ada header Cache-Control."
+    },
+    {
+      "category": "best_practices",
+      "status": "pass",
+      "title": "Error di console browser",
+      "detail": "Tidak ada error JavaScript saat halaman dimuat."
+    },
+    {
+      "category": "best_practices",
+      "status": "pass",
+      "title": "Request gagal",
+      "detail": "Semua aset berhasil dimuat."
+    },
+    {
+      "category": "best_practices",
+      "status": "pass",
+      "title": "Link internal rusak",
+      "detail": "Tidak ada link internal yang bisa dicek."
+    },
+    {
+      "category": "best_practices",
+      "status": "pass",
+      "title": "Rantai redirect",
+      "detail": "Tanpa redirect, langsung ke halaman tujuan."
+    },
+    {
+      "category": "best_practices",
+      "status": "pass",
+      "title": "Doctype HTML5",
+      "detail": "<!doctype html> terpasang."
+    },
+    {
+      "category": "best_practices",
+      "status": "pass",
+      "title": "Koneksi aman untuk pengunjung",
+      "detail": "Pengunjung terhubung lewat koneksi terenkripsi."
+    }
+  ],
+  "recommendations": [
+    "Tambahkan header Strict-Transport-Security agar browser selalu memakai HTTPS.",
+    "Tambahkan Content-Security-Policy untuk membatasi sumber script dan style yang boleh dimuat.",
+    "Tambahkan header X-Content-Type-Options: nosniff.",
+    "Tambahkan X-Frame-Options atau CSP frame-ancestors untuk mencegah clickjacking.",
+    "Tambahkan Referrer-Policy (mis. strict-origin-when-cross-origin).",
+    "Tambahkan Permissions-Policy untuk membatasi akses kamera/mikrofon/lokasi.",
+    "Tulis meta description 50–160 karakter yang mengundang klik dari hasil pencarian.",
+    "Tambahkan link canonical untuk mencegah duplikasi konten di mesin pencari.",
+    "Tambahkan <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">.",
+    "Tambahkan atribut lang pada tag <html>, mis. lang=\"id\".",
+    "Lengkapi og:title, og:description, dan og:image agar link tampil menarik saat dibagikan.",
+    "Tambahkan meta twitter:card agar preview di X/Twitter tampil besar.",
+    "Gunakan tepat satu H1 yang menjelaskan topik utama halaman.",
+    "Buat file robots.txt di root domain.",
+    "Buat sitemap.xml dan daftarkan ke Google Search Console.",
+    "Atur Cache-Control agar aset statis tersimpan di browser pengunjung."
+  ]
+}

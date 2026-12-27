@@ -1,0 +1,88 @@
+name: Website Audit
+run-name: "Audit ${{ inputs.job_id }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "URL website yang diaudit"
+        required: true
+        type: string
+      job_id:
+        description: "ID job audit"
+        required: true
+        type: string
+
+# Satu mesin untuk semua audit: antre, tidak saling menimpa saat publish hasil.
+concurrency:
+  group: website-audit-queue
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: engine/package-lock.json
+
+      - name: Install engine dependencies
+        working-directory: engine
+        run: npm ci
+
+      - name: Install Chromium
+        working-directory: engine
+        run: npx playwright install --with-deps chromium
+
+      - name: Jalankan audit
+        working-directory: engine
+        env:
+          AUDIT_URL: ${{ inputs.url }}
+          JOB_ID: ${{ inputs.job_id }}
+        run: node audit.mjs "$AUDIT_URL" "$JOB_ID"
+
+      - name: Upload artifact hasil
+        uses: actions/upload-artifact@v4
+        with:
+          name: audit-${{ inputs.job_id }}
+          path: results/${{ inputs.job_id }}
+          if-no-files-found: warn
+
+      - name: Terbitkan hasil ke branch results
+        env:
+          JOB_ID: ${{ inputs.job_id }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          REPO_URL="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$REPO_URL" results >/dev/null 2>&1; then
+            git clone --depth 1 --branch results "$REPO_URL" results-branch
+          else
+            mkdir results-branch
+            cd results-branch
+            git init -b results
+            git remote add origin "$REPO_URL"
+            cd ..
+          fi
+          mkdir -p "results-branch/results/${JOB_ID}"
+          cp -r "results/${JOB_ID}/." "results-branch/results/${JOB_ID}/"
+          cd results-branch
+          git config user.name "website-audit-pro[bot]"
+          git config user.email "website-audit-pro@users.noreply.github.com"
+          git add "results/${JOB_ID}"
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan hasil untuk diterbitkan."
+          else
+            git commit -m "Audit ${JOB_ID}"
+            git push origin results
+          fi
